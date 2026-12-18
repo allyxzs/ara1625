@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "name": "Nervous",
+      "group": "control",
+      "confidence": 82,
+      "structures": 3,
+      "hours": 6
+    },
+    {
+      "name": "Cardiovascular",
+      "group": "transport",
+      "confidence": 76,
+      "structures": 4,
+      "hours": 5
+    },
+    {
+      "name": "Respiratory",
+      "group": "exchange",
+      "confidence": 68,
+      "structures": 5,
+      "hours": 4
+    },
+    {
+      "name": "Digestive",
+      "group": "processing",
+      "confidence": 59,
+      "structures": 8,
+      "hours": 3.5
+    },
+    {
+      "name": "Musculoskeletal",
+      "group": "support",
+      "confidence": 71,
+      "structures": 6,
+      "hours": 4.5
+    },
+    {
+      "name": "Immune",
+      "group": "defense",
+      "confidence": 44,
+      "structures": 5,
+      "hours": 2
+    }
+  ]
+}
